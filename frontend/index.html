@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CivicPulse</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>WELCOME TO HACKATHON</h1>
+
+    <p>Your Voice. Your City. Your Change.</p>
+
+    <button id="reportBtn">Report an Issue</button>
+
+    <h2>Report Your Issue</h2>
+
+    <form id="complaintForm">
+
+        <input type="text" id="issueTitle"
+        placeholder="Enter issue title">
+
+        <br><br>
+
+        <textarea id="issueDescription"
+        placeholder="Describe your issue"></textarea>
+
+        <br><br>
+
+        <input type="text" id="location"
+        placeholder="Enter your location">
+
+        <br><br>
+
+        <button type="submit">Submit Complaint</button>
+
+    </form>
+
+    <br>
+
+    <button>Track Complaint</button>
+    <h2>Submitted Complaints</h2>
+
+<div id="complaintList"></div>
+
+</body>
+</html>
